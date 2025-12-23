@@ -1,0 +1,1 @@
+This Power BI dashboard provides a deep-dive analysis of Amazon sales data, transforming complex transactional records into actionable business intelligence. It is designed to help stakeholders track sales performance, understand customer behavior, and optimize product category strategies through interactive visualizations.
